@@ -1,24 +1,35 @@
-MENSAGENS PARA O MUNDO — ATUALIZADO ATÉ 01/08/2026
+MENSAGENS PARA O MUNDO — ACERVO REVISADO ATÉ 28/11/2026
 
 Este pacote contém:
-- index.html: acervo acumulativo com as mensagens revisadas até 01/08/2026.
+- index.html: acervo interativo acumulativo, com a revisão editorial das mensagens até 12/08/2026.
 - manifest.json: identificação do aplicativo instalável.
-- sw.js: serviço de cache offline (versão v6 para renovar o cache dos dispositivos).
+- sw.js: serviço de cache offline (versão v12 para renovar o cache dos dispositivos).
 - icon-180.png, icon-192.png e icon-512.png: ícones do aplicativo.
 
-ATUALIZAÇÃO DESTA VERSÃO
-- Mensagem de Nossa Senhora de 01/08/2026: transcrição portuguesa integral cotejada com as versões italiana e inglesa, texto italiano disponível para consulta e 16 notas explicativas.
-- Notas sobre a Natividade de Maria, a comemoração de 5 de agosto no Santuário, o Magnificat, o plano de Deus, a missão de Maria, a santidade, a Confissão, a Eucaristia, a intercessão, o Rosário, a oração comunitária e a liturgia de Santo Afonso.
-- O acervo histórico Mensagens para o Mundo.pdf foi consultado para relacionar as mensagens de 5 de agosto de 2009, 2010, 2011, 2012 e 2015.
-- A mensagem de 05/08/2026 foi relacionada como continuidade do encontro celebrado.
-- Layout responsivo, botão de instalação direta, pesquisa, navegação e notas anteriores preservados.
+ATUALIZAÇÃO DESTA VERSÃO (v12 — correções técnicas, sem alterar nenhuma fala)
+- Cada mensagem passa a ser identificada pelo seu número próprio, e não pela posição na lista; as mensagens guardadas e o “Continuar” de cada celular são convertidos automaticamente na primeira abertura.
+- Mensagens 35 e 43: a sigla “PR” voltou ao local (Curitiba/PR e São José dos Pinhais/PR); o texto da fala permanece igual.
+- Registro de Jacinta (novembro de 2000): a frase descritiva saiu da caixa da mensagem e foi para “Observação”, sem apagar nada.
+- Aba Dúvidas: removida a menção ao progresso do terço.
+- Selo de conferência: ⓘ nos registros sem transcrição disponível; ✓ nos demais.
+- Números das notas: em 68 pontos de 34 mensagens a bolinha cortava uma palavra ao meio; agora ela vem sempre depois da palavra inteira (texto inalterado).
+- Aviso “Tradução” nas 32 mensagens cujo registro editorial informa que o português foi vertido do italiano (nenhuma fala alterada).
+- Ícone: removido o uso “maskable” para não cortar a rosa no Android.
+
+VERSÃO ANTERIOR
+- Mensagem de 05/08/2026: acrescentada a nota 18 sobre a tradição devocional do natalício de Maria em 5 de agosto, com registros do acervo do Irmão Eduardo, Medjugorje e o esclarecimento eclesial sobre a festa litúrgica de 8 de setembro.
+- Mantidas as 12 notas da mensagem de 12/08/2026 e todas as revisões anteriores.
+- Mensagem de Nossa Senhora de 12/08/2026: tradução portuguesa cotejada com as versões italiana e inglesa do arquivo anual; concordância, pontuação e fluidez corrigidas sem acrescentar conteúdo.
+- Texto italiano e inglês disponíveis para consulta dentro da mensagem.
+- 12 novas notas explicativas sobre o Purgatório, a oração pelos falecidos, as Missas oferecidas pelos defuntos, a comunhão dos santos, o perdão, a misericórdia e a liturgia de 12/08/2026.
+- Preservados o acervo histórico, a pesquisa, os filtros, a navegação, o layout responsivo, o botão de instalação e o funcionamento offline.
 
 PUBLICAÇÃO NO GITHUB PAGES
 1. Extraia todos os arquivos.
 2. Envie todos os arquivos juntos para a pasta publicada pelo GitHub Pages.
 3. Mantenha index.html na raiz da pasta publicada.
 4. Aguarde a publicação e abra o endereço HTTPS.
-5. Atualize a página. O novo cache v6 substitui o anterior.
+5. Atualize a página. O novo cache v12 substitui o anterior.
 
 INSTALAÇÃO
 - Computador/Android: use o botão “Instalar app” no cabeçalho; o navegador apresentará a confirmação quando suportado.
