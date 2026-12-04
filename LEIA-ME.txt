@@ -1,0 +1,17 @@
+MENSAGENS PARA O MUNDO — PWA v54
+
+Atualização incorporada:
+- Bloco de mensagens de 02/12/2010 a 10/04/2011.
+- Transcrições originais preservadas para consulta dentro do aplicativo.
+- Correções de ortografia, pontuação e concordância.
+- 20 notas de rodapé bíblicas, litúrgicas, históricas e de continuidade interna do acervo.
+- Observações editoriais separadas do corpo das mensagens.
+- Manifesto PWA e service worker incluídos para instalação e uso offline.
+
+COMO ABRIR E INSTALAR
+1. Extraia todo o conteúdo do ZIP para uma pasta.
+2. Publique a pasta em um endereço HTTPS (ou abra por localhost em um servidor local).
+3. Acesse index.html pelo navegador.
+4. Use o botão “Instalar app” no aplicativo ou a opção de instalação do navegador.
+
+Observação: navegadores normalmente não permitem instalar um PWA diretamente abrindo o arquivo index.html por file://. É necessário HTTPS ou localhost.
