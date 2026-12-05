@@ -1,4 +1,4 @@
-MENSAGENS PARA O MUNDO — PWA v54
+MENSAGENS PARA O MUNDO — PWA v56
 
 Atualização incorporada:
 - Bloco de mensagens de 02/12/2010 a 10/04/2011.
@@ -15,3 +15,23 @@ COMO ABRIR E INSTALAR
 4. Use o botão “Instalar app” no aplicativo ou a opção de instalação do navegador.
 
 Observação: navegadores normalmente não permitem instalar um PWA diretamente abrindo o arquivo index.html por file://. É necessário HTTPS ou localhost.
+
+
+CORREÇÃO TÉCNICA v55
+- Corrigida a tela em branco ao abrir mensagens antigas que não possuem campos opcionais de citações e cabeçalhos.
+- O leitor agora trata esses campos como listas vazias quando não existem no registro.
+- Cache do PWA atualizado para v55, substituindo o cache anterior após a publicação.
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Extraia o ZIP em uma pasta temporária.
+2. Copie e substitua na raiz do repositório do GitHub Pages os arquivos index.html, sw.js, manifest.json e os três ícones.
+3. Envie/commite as alterações e aguarde a publicação.
+4. Abra o site e atualize com Ctrl+F5.
+Os arquivos do ZIP já estão na raiz do pacote: não crie uma subpasta package_v55 no repositório.
+
+
+ATUALIZACAO EDITORIAL v56
+- Revisao individual aprofundada da mensagem de 14/12/1995, Gaspar/SC.
+- Dez notas de rodape especificas: Advento, misericordia, mensagens anteriores, movimento carismatico, paz e humildade, continuidade eucaristica, Itajai, viagem a Joinville, padre X e cronologia de 1996.
+- Texto original preservado no recurso de consulta; revisao portuguesa apresentada no leitor.
+- Cache PWA atualizado para v56.

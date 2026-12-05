@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'mensagens-para-o-mundo-v54';
+const CACHE_NAME = 'mensagens-para-o-mundo-v56';
 const APP_SHELL = [
   './',
   './index.html',
