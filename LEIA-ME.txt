@@ -1,37 +1,21 @@
-MENSAGENS PARA O MUNDO — PWA v56
+MENSAGENS PARA O MUNDO - PWA v61
 
-Atualização incorporada:
-- Bloco de mensagens de 02/12/2010 a 10/04/2011.
-- Transcrições originais preservadas para consulta dentro do aplicativo.
-- Correções de ortografia, pontuação e concordância.
-- 20 notas de rodapé bíblicas, litúrgicas, históricas e de continuidade interna do acervo.
-- Observações editoriais separadas do corpo das mensagens.
-- Manifesto PWA e service worker incluídos para instalação e uso offline.
+Atualizacao editorial: revisao individual da mensagem de Nossa Senhora de 16/11/1996, Capela Nossa Senhora de Lourdes, Reserva/PR.
 
-COMO ABRIR E INSTALAR
-1. Extraia todo o conteúdo do ZIP para uma pasta.
-2. Publique a pasta em um endereço HTTPS (ou abra por localhost em um servidor local).
-3. Acesse index.html pelo navegador.
-4. Use o botão “Instalar app” no aplicativo ou a opção de instalação do navegador.
+Conteudo desta atualizacao:
+- Texto portugues corrigido, mantendo o sentido e a voz da mensagem.
+- Cinco notas individuais ampliadas e vinculadas a trechos especificos.
+- Contexto liturgico do sabado da 32a semana do Tempo Comum de 1996.
+- Historia das manifestacoes de Barreiro/Reserva as quatro criancas, com cronologia de 1995 a 1998.
+- Continuidade com as mensagens de 30/06/1996, 22/08/2002 e 11/08/2009.
+- Distincao geografica expressa: a referencia a Londrina nao a identifica como local de aparicoes; as manifestacoes as criancas aqui tratadas sao as de Barreiro, em Reserva/PR.
+- Pedidos de oracao, Rosarios, vida sacramental e jejum relatados para o ciclo de Barreiro.
+- Transcricao original preservada para consulta.
 
-Observação: navegadores normalmente não permitem instalar um PWA diretamente abrindo o arquivo index.html por file://. É necessário HTTPS ou localhost.
+Instalacao/atualizacao:
+1. Extraia todos os arquivos mantendo-os na mesma pasta.
+2. Publique os arquivos na raiz do repositorio do GitHub Pages, substituindo os anteriores.
+3. Aguarde a publicacao e abra o site com Ctrl+F5.
+4. Se o aplicativo ja estiver instalado, feche-o completamente e abra-o novamente para receber a nova versao.
 
-
-CORREÇÃO TÉCNICA v55
-- Corrigida a tela em branco ao abrir mensagens antigas que não possuem campos opcionais de citações e cabeçalhos.
-- O leitor agora trata esses campos como listas vazias quando não existem no registro.
-- Cache do PWA atualizado para v55, substituindo o cache anterior após a publicação.
-
-PUBLICAÇÃO NO GITHUB PAGES
-1. Extraia o ZIP em uma pasta temporária.
-2. Copie e substitua na raiz do repositório do GitHub Pages os arquivos index.html, sw.js, manifest.json e os três ícones.
-3. Envie/commite as alterações e aguarde a publicação.
-4. Abra o site e atualize com Ctrl+F5.
-Os arquivos do ZIP já estão na raiz do pacote: não crie uma subpasta package_v55 no repositório.
-
-
-ATUALIZACAO EDITORIAL v56
-- Revisao individual aprofundada da mensagem de 14/12/1995, Gaspar/SC.
-- Dez notas de rodape especificas: Advento, misericordia, mensagens anteriores, movimento carismatico, paz e humildade, continuidade eucaristica, Itajai, viagem a Joinville, padre X e cronologia de 1996.
-- Texto original preservado no recurso de consulta; revisao portuguesa apresentada no leitor.
-- Cache PWA atualizado para v56.
+Arquivos principais: index.html, manifest.json, sw.js e icones PNG.
