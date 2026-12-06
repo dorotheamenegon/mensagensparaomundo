@@ -1,4 +1,4 @@
-MENSAGENS PARA O MUNDO - PWA v68
+MENSAGENS PARA O MUNDO - PWA v69
 
 Atualização de experiência, pesquisa e navegação. Preserva integralmente o acervo, as mensagens, as transcrições originais e as notas do pacote v67.
 
@@ -13,8 +13,10 @@ Melhorias desta versão:
 - Indicadores editoriais na página inicial: mensagens com notas, registros com revisão editorial e textos originais preservados.
 - Destaques fixos de mensagens específicas substituídos por acesso amplo ao índice, sem privilegiar determinadas mensagens.
 - Filtros protegidos contra campos opcionais ausentes, evitando erros em registros antigos ou incompletos.
+- Corrigido o escopo do auxiliar de busca por ID usado pelas revisões incrementais, que impedia a execução do JavaScript antes da montagem da página.
+- Adicionada proteção de renderização: se uma seção falhar, o leitor recebe uma mensagem de recuperação em vez de uma área vazia.
 - Texto de apresentação e dúvidas esclarece a identidade das aparições em São José dos Pinhais, mesmo quando mensagens são recebidas em outras cidades.
-- Cache PWA atualizado para v68.
+- Cache PWA atualizado para v69.
 
 Arquivos: index.html, manifest.json, sw.js, icon-180.png, icon-192.png e icon-512.png.
 
