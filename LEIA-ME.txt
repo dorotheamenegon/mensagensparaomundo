@@ -1,21 +1,21 @@
-MENSAGENS PARA O MUNDO - PWA v61
+MENSAGENS PARA O MUNDO - PWA v68
 
-Atualizacao editorial: revisao individual da mensagem de Nossa Senhora de 16/11/1996, Capela Nossa Senhora de Lourdes, Reserva/PR.
+Atualização de experiência, pesquisa e navegação. Preserva integralmente o acervo, as mensagens, as transcrições originais e as notas do pacote v67.
 
-Conteudo desta atualizacao:
-- Texto portugues corrigido, mantendo o sentido e a voz da mensagem.
-- Cinco notas individuais ampliadas e vinculadas a trechos especificos.
-- Contexto liturgico do sabado da 32a semana do Tempo Comum de 1996.
-- Historia das manifestacoes de Barreiro/Reserva as quatro criancas, com cronologia de 1995 a 1998.
-- Continuidade com as mensagens de 30/06/1996, 22/08/2002 e 11/08/2009.
-- Distincao geografica expressa: a referencia a Londrina nao a identifica como local de aparicoes; as manifestacoes as criancas aqui tratadas sao as de Barreiro, em Reserva/PR.
-- Pedidos de oracao, Rosarios, vida sacramental e jejum relatados para o ciclo de Barreiro.
-- Transcricao original preservada para consulta.
+A identidade histórica foi mantida: o aplicativo apresenta as aparições de Nossa Senhora em São José dos Pinhais. Mensagens recebidas durante visitas a outras cidades permanecem vinculadas a essa mesma história, com distinção entre local de recebimento, destinatário e lugares apenas citados.
 
-Instalacao/atualizacao:
-1. Extraia todos os arquivos mantendo-os na mesma pasta.
-2. Publique os arquivos na raiz do repositorio do GitHub Pages, substituindo os anteriores.
-3. Aguarde a publicacao e abra o site com Ctrl+F5.
-4. Se o aplicativo ja estiver instalado, feche-o completamente e abra-o novamente para receber a nova versao.
+Melhorias desta versão:
+- Busca do Arquivo também consulta títulos, categorias, conteúdo e fontes das notas de rodapé.
+- Novo Índice histórico e temático, com pesquisa em mensagens e notas e filtros por temas, títulos marianos e categorias editoriais.
+- Navegação cronológica com mensagens mais antigas ou mais recentes primeiro.
+- Atalho para ir diretamente a um ano.
+- Fontes que contêm endereços web aparecem como links clicáveis nas notas.
+- Indicadores editoriais na página inicial: mensagens com notas, registros com revisão editorial e textos originais preservados.
+- Destaques fixos de mensagens específicas substituídos por acesso amplo ao índice, sem privilegiar determinadas mensagens.
+- Filtros protegidos contra campos opcionais ausentes, evitando erros em registros antigos ou incompletos.
+- Texto de apresentação e dúvidas esclarece a identidade das aparições em São José dos Pinhais, mesmo quando mensagens são recebidas em outras cidades.
+- Cache PWA atualizado para v68.
 
-Arquivos principais: index.html, manifest.json, sw.js e icones PNG.
+Arquivos: index.html, manifest.json, sw.js, icon-180.png, icon-192.png e icon-512.png.
+
+Atualização: extraia todos os arquivos juntos e publique-os na raiz do site, substituindo os anteriores. Se o aplicativo já estiver instalado, feche-o completamente e abra novamente.

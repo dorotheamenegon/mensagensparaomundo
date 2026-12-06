@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Mensagens para o Mundo",
   "short_name": "Mensagens",
-  "description": "Acervo de mensagens em português com notas bíblicas, históricas e litúrgicas.",
+  "description": "Acervo das aparições de Nossa Senhora em São José dos Pinhais, com mensagens também recebidas em outras cidades e notas bíblicas, históricas e litúrgicas.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
