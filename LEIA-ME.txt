@@ -1,23 +1,26 @@
-MENSAGENS PARA O MUNDO - PWA v69
+MENSAGENS PARA O MUNDO - PWA v70
 
-Atualização de experiência, pesquisa e navegação. Preserva integralmente o acervo, as mensagens, as transcrições originais e as notas do pacote v67.
+Atualização editorial e de conteúdo. Preserva o acervo, as mensagens, as transcrições originais e as correções de estabilidade da versão v69.
 
-A identidade histórica foi mantida: o aplicativo apresenta as aparições de Nossa Senhora em São José dos Pinhais. Mensagens recebidas durante visitas a outras cidades permanecem vinculadas a essa mesma história, com distinção entre local de recebimento, destinatário e lugares apenas citados.
+Identidade histórica preservada: o aplicativo apresenta as aparições de Nossa Senhora em São José dos Pinhais. Mensagens recebidas durante visitas a outras cidades permanecem vinculadas a essa mesma história, com distinção entre local de recebimento, destinatário e lugares apenas citados.
 
-Melhorias desta versão:
-- Busca do Arquivo também consulta títulos, categorias, conteúdo e fontes das notas de rodapé.
-- Novo Índice histórico e temático, com pesquisa em mensagens e notas e filtros por temas, títulos marianos e categorias editoriais.
-- Navegação cronológica com mensagens mais antigas ou mais recentes primeiro.
-- Atalho para ir diretamente a um ano.
-- Fontes que contêm endereços web aparecem como links clicáveis nas notas.
-- Indicadores editoriais na página inicial: mensagens com notas, registros com revisão editorial e textos originais preservados.
-- Destaques fixos de mensagens específicas substituídos por acesso amplo ao índice, sem privilegiar determinadas mensagens.
-- Filtros protegidos contra campos opcionais ausentes, evitando erros em registros antigos ou incompletos.
-- Corrigido o escopo do auxiliar de busca por ID usado pelas revisões incrementais, que impedia a execução do JavaScript antes da montagem da página.
-- Adicionada proteção de renderização: se uma seção falhar, o leitor recebe uma mensagem de recuperação em vez de uma área vazia.
-- Texto de apresentação e dúvidas esclarece a identidade das aparições em São José dos Pinhais, mesmo quando mensagens são recebidas em outras cidades.
-- Cache PWA atualizado para v69.
+Melhorias estruturais mantidas da versão anterior:
+- Busca ampliada para consultar mensagens, títulos, categorias, fontes e notas de rodapé.
+- Índice histórico e temático, com pesquisa em mensagens e notas e filtros por temas, títulos marianos e categorias editoriais.
+- Navegação cronológica com mensagens mais antigas ou mais recentes primeiro e atalho por ano.
+- Fontes com endereços web clicáveis nas notas.
+- Indicadores editoriais na página inicial.
+- Filtros protegidos contra campos opcionais ausentes.
+- Correção do escopo do auxiliar de busca por ID e proteção de renderização para evitar tela vazia.
+- Cache PWA atualizado para v70.
 
-Arquivos: index.html, manifest.json, sw.js, icon-180.png, icon-192.png e icon-512.png.
+Revisão individual desta atualização (06/12/2026):
+- 14/06/1999 - São José dos Pinhais/PR: oito notas novas e ampliação das conexões litúrgicas, bíblicas, eucarísticas e da cronologia da imagem Rosa Mística. O livro histórico situa a chegada da imagem em 25/09/1998, o início das lágrimas de óleo e sal em janeiro de 1999 e o choro de sangue em 25/06/1999.
+- 23/07/1999 - Itajaí/SC: seis notas novas sobre São Rafael Arcanjo, Santa Brígida, a Igreja como Corpo Místico, a Cruz Gloriosa, o Imaculado Coração e a conversão da cidade.
+- 02/08/1999 - São José dos Pinhais/PR: quatro notas novas sobre São Pedro Julião Eymard, adoração eucarística, Podbrdo/Medjugorje e a cooperação na obra de Deus; a nota anterior sobre a sequência do anúncio de 1995 foi aprofundada.
+- Os três registros existentes foram atualizados no lugar, sem duplicação. Os textos originais permanecem preservados.
+- Total desta atualização: 18 novas notas, distribuídas pelas três mensagens.
 
-Atualização: extraia todos os arquivos juntos e publique-os na raiz do site, substituindo os anteriores. Se o aplicativo já estiver instalado, feche-o completamente e abra novamente.
+Arquivos do pacote: index.html, manifest.json, sw.js, icon-180.png, icon-192.png, icon-512.png e este arquivo LEIA-ME.txt.
+
+Instalação/atualização: extraia todos os arquivos juntos e publique-os na raiz do site, substituindo os anteriores. Se o aplicativo já estiver instalado, feche-o completamente e abra novamente. Para atualizar a página no navegador, use Ctrl+F5.
