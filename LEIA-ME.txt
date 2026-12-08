@@ -1,26 +1,20 @@
-MENSAGENS PARA O MUNDO - PWA v70
+MENSAGENS PARA O MUNDO - PWA v78
 
-Atualização editorial e de conteúdo. Preserva o acervo, as mensagens, as transcrições originais e as correções de estabilidade da versão v69.
+Atualizacao editorial de 08/12/2026. Preserva o acervo, as transcricoes originais e as melhorias de leitura das versoes anteriores.
 
-Identidade histórica preservada: o aplicativo apresenta as aparições de Nossa Senhora em São José dos Pinhais. Mensagens recebidas durante visitas a outras cidades permanecem vinculadas a essa mesma história, com distinção entre local de recebimento, destinatário e lugares apenas citados.
+Revisao individual desta atualizacao:
+- 17/03/2000 - Sorocaba/SP: revisao da mensagem de Nossa Senhora, registro 60 do acervo.
+- Corrigidas ortografia, concordancia, pontuacao e fluidez, preservando o conteudo e a voz da transcricao.
+- Acrescentadas notas sobre a maternidade espiritual de Maria, oracao, combate espiritual, dons do Espirito Santo, aparicoes e discernimento, adoração de Jesus, supersticao e sacramentais, amor familiar, oracao pelos jovens e sacerdotes, Imaculada Conceicao e a devoção historica a Nossa Senhora da Ponte em Sorocaba.
+- A nota sobre “benzimentos” distingue as praticas supersticiosas indicadas pelo contexto das bencaos cristas reconhecidas como sacramentais.
+- A nota historica sobre Nossa Senhora da Ponte foi conferida no site oficial da Arquidiocese de Sorocaba.
+- A transcricao original foi mantida no registro para consulta.
+- Fonte primaria cotejada: Mensagens para o Mundo, compilacao portuguesa, pagina 21.
 
-Melhorias estruturais mantidas da versão anterior:
-- Busca ampliada para consultar mensagens, títulos, categorias, fontes e notas de rodapé.
-- Índice histórico e temático, com pesquisa em mensagens e notas e filtros por temas, títulos marianos e categorias editoriais.
-- Navegação cronológica com mensagens mais antigas ou mais recentes primeiro e atalho por ano.
-- Fontes com endereços web clicáveis nas notas.
-- Indicadores editoriais na página inicial.
-- Filtros protegidos contra campos opcionais ausentes.
-- Correção do escopo do auxiliar de busca por ID e proteção de renderização para evitar tela vazia.
-- Cache PWA atualizado para v70.
-
-Revisão individual desta atualização (06/12/2026):
-- 14/06/1999 - São José dos Pinhais/PR: oito notas novas e ampliação das conexões litúrgicas, bíblicas, eucarísticas e da cronologia da imagem Rosa Mística. O livro histórico situa a chegada da imagem em 25/09/1998, o início das lágrimas de óleo e sal em janeiro de 1999 e o choro de sangue em 25/06/1999.
-- 23/07/1999 - Itajaí/SC: seis notas novas sobre São Rafael Arcanjo, Santa Brígida, a Igreja como Corpo Místico, a Cruz Gloriosa, o Imaculado Coração e a conversão da cidade.
-- 02/08/1999 - São José dos Pinhais/PR: quatro notas novas sobre São Pedro Julião Eymard, adoração eucarística, Podbrdo/Medjugorje e a cooperação na obra de Deus; a nota anterior sobre a sequência do anúncio de 1995 foi aprofundada.
-- Os três registros existentes foram atualizados no lugar, sem duplicação. Os textos originais permanecem preservados.
-- Total desta atualização: 18 novas notas, distribuídas pelas três mensagens.
+Ajuste de leitura global mantido:
+- Paragrafos das mensagens sem espacos verticais adicionais entre si.
+- Texto das mensagens justificado, com hifenizacao automatica e entrelinha compacta, inclusive nas falas dialogadas e em telas menores.
 
 Arquivos do pacote: index.html, manifest.json, sw.js, icon-180.png, icon-192.png, icon-512.png e este arquivo LEIA-ME.txt.
 
-Instalação/atualização: extraia todos os arquivos juntos e publique-os na raiz do site, substituindo os anteriores. Se o aplicativo já estiver instalado, feche-o completamente e abra novamente. Para atualizar a página no navegador, use Ctrl+F5.
+Instalacao/atualizacao: extraia todos os arquivos juntos e publique-os na raiz do site, substituindo os anteriores. Se o aplicativo ja estiver instalado, feche-o completamente e abra novamente. Para atualizar a pagina no navegador, use Ctrl+F5.
